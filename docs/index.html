@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="maple-release-version" content="v2.77.0" />
-    <meta name="maple-release-notes-hash" content="63ae5e4e46d22dc3" />
+    <meta name="maple-release-notes-hash" content="fefa735958247ee4" />
     <title>Maple Income — 메이플스토리 수익 정산 &amp; 캐릭터 관리</title>
     <link rel="icon" type="image/png" href="./screenshots/app-logo.png" />
     <meta
@@ -315,9 +315,47 @@ v2.77.0
         <article class="page-card rounded-2xl p-6 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
             <div class="flex items-center gap-2.5">
-              <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.76.0" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-sky-300 transition">v2.76.0</a>
+              <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.77.0" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-sky-300 transition">v2.77.0</a>
               <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/35">LATEST</span>
-              <span class="text-xs text-slate-400">2026-11-30</span>
+              <span class="text-xs text-slate-400">2026-12-01</span>
+            </div>
+            <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.77.0" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-400 hover:underline">릴리스 보기 →</a>
+          </div>
+          <div class="space-y-4">
+            <div class="space-y-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-emerald-500/15 text-emerald-300 border-emerald-500/30">신규 기능</span>
+              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
+                <li class="leading-relaxed"><strong class="text-white font-semibold">잠재능력·소울 잠재능력·큐브 아이템별 보기</strong>: 강화 기록의 잠재능력·큐브·소울 잠재능력 탭에도 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">아이템별</code> 보기가 생겼습니다. 캐릭터·아이템마다 쓴 메소, 재설정·사용 횟수, 첫 등급 → 마지막 등급, 마지막 옵션, 등급 상승·천장 횟수, 큐브별 사용 횟수(큐브 그림)를 카드로 모아 봅니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">입력 초기화·필터 초기화</strong>: 가계부 새 항목 추가, 드롭 기록 등록, 아이템 직접 등록, 새 사냥 기록 추가, 노트(보스 클리어 타임·스펙업 목표·링크·보스 파티) 입력란에 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[입력 초기화]</code>가 생겼습니다. 강화 기록과 노트 목록은 걸러 보고 있을 때 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[필터 초기화]</code>로 한 번에 전체로 돌아갑니다
+                </li>
+              </ul>
+            </div>
+            <div class="space-y-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-sky-500/15 text-sky-300 border-sky-500/30">개선</span>
+              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
+                <li class="leading-relaxed"><strong class="text-white font-semibold">아이템별 카드에서 목록으로</strong>: 스타포스를 포함한 강화 기록 아이템별 카드를 누르면 그 캐릭터·아이템의 기록 목록으로 바로 넘어갑니다. 카드에 캐릭터 이름도 함께 보입니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">강화 기록 탭 순서</strong>: <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">스타포스 · 잠재능력 · 큐브 · 소울 잠재능력</code> 순서로 바뀌었습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">드롭 기록 등록 아이템 선택</strong>: 드롭 아이템 칸이 첫 아이템으로 미리 채워지지 않고 비어 있습니다. 아이템을 고른 뒤에 등록할 수 있습니다
+                </li>
+              </ul>
+            </div>
+            <div class="space-y-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-amber-500/15 text-amber-300 border-amber-500/30">버그 수정</span>
+              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
+                <li class="leading-relaxed"><strong class="text-white font-semibold">드롭 아이템 저장 실패 시 화면 불일치</strong>: 드롭 아이템·드롭 기록·보관함을 저장하지 못했을 때 화면에는 바뀐 내용이 남아 있던 문제를 고쳤습니다. 이제 저장 전 상태로 돌아가고 오류 알림이 뜹니다. 아이템 직접 등록이 실패하면 입력한 이름·시세가 입력란에 다시 채워집니다
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="page-card rounded-2xl p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
+            <div class="flex items-center gap-2.5">
+              <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.76.0" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-sky-300 transition">v2.76.0</a>
+              <span class="text-xs text-slate-400">2026-12-01</span>
             </div>
             <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.76.0" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-400 hover:underline">릴리스 보기 →</a>
           </div>
@@ -375,75 +413,6 @@ v2.77.0
               <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-amber-500/15 text-amber-300 border-amber-500/30">버그 수정</span>
               <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
                 <li class="leading-relaxed"><strong class="text-white font-semibold">웹 가이드 캐릭터 스펙 화면</strong>: 웹 가이드의 캐릭터 스펙 스크린샷에 오류 안내가 찍혀 있던 문제를 고쳤습니다
-                </li>
-              </ul>
-            </div>
-          </div>
-        </article>
-        <article class="page-card rounded-2xl p-6 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
-            <div class="flex items-center gap-2.5">
-              <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.75.0" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-sky-300 transition">v2.75.0</a>
-              <span class="text-xs text-slate-400">2026-11-28</span>
-            </div>
-            <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.75.0" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-400 hover:underline">릴리스 보기 →</a>
-          </div>
-          <div class="space-y-4">
-            <div class="space-y-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-emerald-500/15 text-emerald-300 border-emerald-500/30">신규 기능</span>
-              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
-                <li class="leading-relaxed"><strong class="text-white font-semibold">스크린샷 여러 줄 한 번에 등록</strong>: 경매장 정산 스샷에서 여러 줄을 인식하면 줄마다 체크 상자가 생기고, 체크한 줄을 한 번에 등록할 수 있습니다
-                  <ul class="mt-1.5 ml-4 space-y-1 text-xs text-slate-400 list-disc">
-                    <li>드롭 아이템: 창 아래에서 파티를 고르고 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[선택한 N건 수익 등록]</code>을 누릅니다. 등록한 줄은 창에서 빠지므로 파티가 다른 줄은 파티를 바꿔 이어서 등록할 수 있습니다</li>
-                    <li>가계부: 창 아래에서 캐릭터를 고르고 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[선택한 N건 추가]</code>를 누릅니다. 캐릭터가 다른 줄은 캐릭터를 바꿔 이어서 넣을 수 있습니다</li>
-                    <li>한 번에 등록한 기록은 알림의 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[되돌리기]</code>로 한 번에 지울 수 있습니다</li>
-                  </ul>
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">여러 개 판 아이템 수량만큼 등록</strong>: 연마석·소울 에테르처럼 여러 개를 한 줄로 판 소비·기타 아이템은 개당 가격으로 판 개수만큼 기록됩니다. 스샷으로 채우면 단추가 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[수익 등록 · 5개]</code>처럼 바뀌고, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[보관함 등록]</code>도 같은 개수만큼 넣습니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">소울 잠재능력 기댓값 계산</strong>: 강화 기록에 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">소울 잠재능력</code> 탭이 따로 생겼습니다
-                  <ul class="mt-1.5 ml-4 space-y-1 text-xs text-slate-400 list-disc">
-                    <li>기댓값 계산에서 원하는 옵션이 나올 때까지의 재설정 비용과 증폭 단계별 비용(실패할수록 오르는 성공 확률 반영)을 한 창에서 함께 계산합니다</li>
-                    <li>소울 에테르는 드롭 아이템에 등록한 시세를 쓰고, 계산 창에서 시세를 고쳐 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[등록]</code>하면 드롭 아이템 시세에도 반영됩니다</li>
-                  </ul>
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">드롭 분배 배율 조정</strong>: 내 파티를 고르면 나와 파티원의 분배 배율이 보이고, 이번 드롭에서만 바꿔 등록할 수 있습니다. 0으로 두면 그 파티원은 분배에서 빠지고, 파티 설정은 그대로 남습니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">보스 클리어 타임 파티 연결</strong>: 클리어 타임을 기록할 때 보스 파티를 고를 수 있고, 기록과 클리어 추이를 파티 인원별로 나눠 봅니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">보스 파티 내 캐릭터·길드 표시</strong>: 파티원 중 내 캐릭터에 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">내 캐릭터</code>가 붙고, 월드 옆에 길드가 깃발 아이콘과 함께 보입니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">내가 등록한 아이템 탭</strong>: 드롭 아이템의 등록된 아이템 표가 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">등록된 아이템</code>·<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">내가 등록한 아이템</code> 탭으로 나뉘고, 아이템 이름을 누르면 시세 기록 그래프가 펼쳐집니다
-                </li>
-              </ul>
-            </div>
-            <div class="space-y-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-sky-500/15 text-sky-300 border-sky-500/30">개선</span>
-              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
-                <li class="leading-relaxed"><strong class="text-white font-semibold">웹 경매장 스샷 인식</strong>: 메이플스토리 홈페이지 경매장 화면 스샷도 아이템 이름·금액을 제대로 읽습니다. 가격 앞 아이콘이나 잠재 등급 표시가 이름에 섞여 들어가던 문제를 줄였습니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">강화된 아이템 시세 주의</strong>: 드롭 아이템 시세 스샷에 주문서·스타포스 강화가 된 장비가 찍히면 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">강화됨</code>으로 알려 줍니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">위쪽 도구 막대 정리</strong>: 드롭 아이템(<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[시세 스샷]</code>·<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[파티 등록]</code>·<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[분배금 계산]</code>), 사냥 기록(<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[시세 스샷]</code>·<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[사냥 위젯]</code>), 강화 기록(<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">[가계부 등록]</code>)의 위쪽 단추를 한 묶음으로 정리했습니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">새로고침 단추 이름 통일</strong>: 화면마다 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">조회</code>·<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">장비 조회</code> 등으로 달랐던 단추 이름을 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">새로고침</code>으로 맞췄습니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">강화 기록 가계부 등록</strong>: 가계부 등록 창에 아이템 이미지와 월드·캐릭터가 함께 보입니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">확률 비교 공식 확률표</strong>: 강화 기록의 확률 비교에서 고른 기간에 기록이 없어도 공식 확률표를 보여 줍니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">스샷 유의사항</strong>: 스샷 입력 창의 유의사항을 화면에 맞는 내용으로 나눴습니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">보스 클리어 타임 입력 줄 정리</strong>: <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">클리어 기록 입력</code> 제목과 보스 파티 선택이 좁은 창에서도 줄바꿈 없이 한 줄로 유지됩니다
-                </li>
-                <li class="leading-relaxed"><strong class="text-white font-semibold">사용설명서</strong>: 이번 기능들을 사용설명서에 반영했습니다
-                </li>
-              </ul>
-            </div>
-            <div class="space-y-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-amber-500/15 text-amber-300 border-amber-500/30">버그 수정</span>
-              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
-                <li class="leading-relaxed"><strong class="text-white font-semibold">자정 넘어 등록한 지난 날짜 기록 시각</strong>: 스샷이나 날짜 선택으로 지난 날짜를 고르면 그날의 지금 시각으로 기록되어 순서가 뒤섞이던 문제를 고쳤습니다. 지난 날짜는 그날 23:59로 기록됩니다
                 </li>
               </ul>
             </div>
