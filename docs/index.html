@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="maple-release-version" content="v2.81.0" />
-    <meta name="maple-release-notes-hash" content="f0dc9e5e81a3b7b5" />
+    <meta name="maple-release-notes-hash" content="6b7c7be8ae157f78" />
     <title>Maple Income — 메이플스토리 수익 정산 &amp; 캐릭터 관리</title>
     <link rel="icon" type="image/png" href="./screenshots/app-logo.png" />
     <meta
@@ -315,9 +315,73 @@ v2.81.0
         <article class="page-card rounded-2xl p-6 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
             <div class="flex items-center gap-2.5">
-              <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.80.0" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-sky-300 transition">v2.80.0</a>
+              <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.81.0" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-sky-300 transition">v2.81.0</a>
               <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/35">LATEST</span>
-              <span class="text-xs text-slate-400">2026-12-10</span>
+              <span class="text-xs text-slate-400">2026-12-14</span>
+            </div>
+            <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.81.0" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-400 hover:underline">릴리스 보기 →</a>
+          </div>
+          <div class="space-y-4">
+            <div class="space-y-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-slate-700/60 text-slate-200 border-slate-600">새 기능</span>
+              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
+                <li class="leading-relaxed"><strong class="text-white font-semibold">분배 받은 드롭 등록</strong>: 드롭 기록에서 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">분배 받음</code>을 켜면 파티원이 판 아이템의 분배금을 받은 쪽에서도 수익으로 등록할 수 있습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">정산 내역 탭</strong>: 드롭 기록에서 파티 분배 정산을 한곳에 모아 보고 체크할 수 있습니다. 아직 정산하지 않은 분배는 기간과 상관없이 모두 보입니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">보관 중인 파티 드롭 정산</strong>: 파티를 골라 보관함에 넣은 아이템도 파티원별 정산을 체크할 수 있고, 나중에 판매하거나 사용해도 체크한 내용이 이어집니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">보스 처치 자동 확인</strong>: 자동 갱신을 켜 두면 앱을 보고 있지 않아도 잡은 보스가 자동으로 체크됩니다. 확인 간격은 설정 &gt; 알림에서 5·10·15·30분 또는 끔으로 고를 수 있습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">자정 직전 동기화</strong>: 매일 자정 직전에 자동 모드 캐릭터를 한 번 더 확인해, 자정 전에 잡은 보스가 다음 날 처치로 남는 일을 줄였습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">잠재능력 기댓값 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">또는</code> 조건</strong>: 잠재능력·큐브·소울 기댓값 계산에서 여러 목표를 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">또는</code>으로 이어 하나라도 나올 확률과 기댓값을 계산할 수 있습니다. 조건 묶음마다 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">합산</code>을 켜거나 끌 수 있습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">캐릭터 카드 진행 막대 색</strong>: 설정 &gt; 테마에서 대시보드 캐릭터 카드의 주간·일간·월간·완료 막대 색을 직접 고를 수 있습니다
+                </li>
+              </ul>
+            </div>
+            <div class="space-y-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-sky-500/15 text-sky-300 border-sky-500/30">개선</span>
+              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
+                <li class="leading-relaxed"><strong class="text-white font-semibold">수익 이미지 새 디자인</strong>: 이번 주 실현 수익과 주간·월간 결산 이미지를 새로 꾸몄습니다. 캐릭터 얼굴과 드롭 아이템 그림이 함께 나오고, 크기가 두 배로 커져 더 선명합니다. <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">캐릭터명 가리기</code>를 켜면 얼굴도 가려집니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">드롭 기록 캐릭터별 보기</strong>: 획득 내역과 정산 내역도 수익 내역처럼 캐릭터별로 묶어 볼 수 있습니다. 획득 내역에는 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">사용 내역</code>을 합치고 전체·보관·사용·판매로 나눠 보는 단추를 넣었습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">1:1 교환액 표시</strong>: 파티 분배에서 교환창에 보여야 하는 수수료 전 금액을 함께 보여 줍니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">드롭 기록 화면 정리</strong>: <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">분배 제외</code>를 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">분배 제외(독식)</code>으로 바꾸고, 메모와 단추 위치를 정리했습니다. 보관함으로 되돌릴 때는 확인 창이 먼저 뜹니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">강화 기록 필터</strong>: 캐릭터·아이템·큐브를 이미지가 보이는 목록에서 고르고, 항목이 많으면 초성으로 검색할 수 있습니다. 캐릭터 목록에는 월드도 나옵니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">사냥 기록 추가 화면 정리</strong>: 날짜·캐릭터·메모와 사냥 시간·획득량을 보기 쉽게 다시 배치했습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">캐릭터 얼굴 확대</strong>: 캐릭터 선택창, 드롭 기록, 보스 파티, 활동 달력 등에서 캐릭터 얼굴이 크게 보입니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">되돌리기 개선</strong>: 그 사이 다른 기록을 바꿨어도 방금 한 동작만 골라 되돌릴 수 있습니다
+                </li>
+              </ul>
+            </div>
+            <div class="space-y-2">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-amber-500/15 text-amber-300 border-amber-500/30">버그 수정</span>
+              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
+                <li class="leading-relaxed"><strong class="text-white font-semibold">강화 기록 가계부 등록</strong>: 등록한 가계부 항목의 날짜를 고치면 같은 강화 기록이 다시 나오던 문제와, 내용이 같은 새 기록이 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">등록됨</code>으로 막히던 문제를 고쳤습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">분배 제외 해제</strong>: 드롭 기록을 수정할 때 분배 제외를 꺼도 저장되지 않던 문제를 고쳤습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">판매 취소</strong>: 판매 기록의 파티나 분배 제외를 바꾼 뒤 판매를 취소하면 획득 기록과 보관함이 맞지 않던 문제를 고쳤습니다
+                </li>
+                <li class="leading-relaxed"><strong class="text-white font-semibold">스탯 개요 소수점</strong>: 캐릭터 스펙의 스탯 개요에서 소수점 아래 값이 빠져 보이던 문제를 고쳤습니다(예: 재사용 대기시간 미적용 7.5%가 7%로 표시)
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="page-card rounded-2xl p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
+            <div class="flex items-center gap-2.5">
+              <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.80.0" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-sky-300 transition">v2.80.0</a>
+              <span class="text-xs text-slate-400">2026-12-11</span>
             </div>
             <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.80.0" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-400 hover:underline">릴리스 보기 →</a>
           </div>
@@ -413,24 +477,6 @@ v2.81.0
                 <li class="leading-relaxed"><strong class="text-white font-semibold">주황버섯 펫 반점 위치 수정</strong>: 주황버섯 펫의 갓 무늬가 갓 바깥으로 삐져나오던 문제를 수정했습니다
                 </li>
                 <li class="leading-relaxed"><strong class="text-white font-semibold">대시보드 배경 빈틈 수정</strong>: 창 크기를 빠르게 늘리거나 줄일 때 대시보드 마을 배경에 빈틈이 보이던 문제를 수정했습니다
-                </li>
-              </ul>
-            </div>
-          </div>
-        </article>
-        <article class="page-card rounded-2xl p-6 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
-            <div class="flex items-center gap-2.5">
-              <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.78.2" target="_blank" rel="noopener noreferrer" class="text-lg font-extrabold text-white hover:text-sky-300 transition">v2.78.2</a>
-              <span class="text-xs text-slate-400">2026-12-05</span>
-            </div>
-            <a href="https://github.com/th0079/maplestory-income-releases/releases/tag/v2.78.2" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-400 hover:underline">릴리스 보기 →</a>
-          </div>
-          <div class="space-y-4">
-            <div class="space-y-2">
-              <span class="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-bold border bg-amber-500/15 text-amber-300 border-amber-500/30">버그 수정</span>
-              <ul class="space-y-1.5 text-sm text-slate-300 pl-1">
-                <li class="leading-relaxed"><strong class="text-white font-semibold">특수 스킬 반지 스샷 등록·시세 갱신 지원</strong>: 경매장 스크린샷에 레벨 표기 없이 이름만 적혀 있는 특수 스킬 반지(<code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">리스트레인트 링</code>, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">컨티뉴어스 링</code> 및 직접 등록한 <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">Lv</code> 표기 반지)가 미등록으로 막히던 문제를 수정했습니다. 같은 반지의 여러 레벨(예: <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">Lv3</code>, <code class="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 text-xs font-mono">Lv4</code>)을 함께 등록해 둔 경우 스샷 인식 창에서 레벨을 바로 골라 등록하거나 시세를 반영할 수 있습니다
                 </li>
               </ul>
             </div>
